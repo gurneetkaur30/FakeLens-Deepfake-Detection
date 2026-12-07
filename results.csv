@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,AUC,False alarm rate (real flagged fake),Miss rate (fake passed as real),Params (M),Size (MB),Speed (ms/img),Face-focus (%),Train time (min)
+EfficientNetB0,0.8125,0.787,0.857,0.8205,0.8957,0.232,0.143,4.05,27.9,9.95,23.6,2.8
+MobileNetV2,0.7695,0.7263,0.865,0.7896,0.867,0.326,0.135,2.26,19.3,5.19,41.0,1.9
+Xception,0.7875,0.8156,0.743,0.7776,0.8772,0.168,0.257,20.86,142.6,4.53,19.9,4.0
+FakeLens-Hybrid,0.8555,0.8435,0.873,0.858,0.9349,0.162,0.127,27.17,189.8,19.16,27.8,7.1
