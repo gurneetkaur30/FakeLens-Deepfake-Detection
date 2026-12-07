@@ -64,4 +64,4 @@ Python, TensorFlow, Keras, scikit-learn, Google Colab
 - Next steps: evaluate on additional datasets, test robustness to compression, try pruning/quantization/distillation, and validate on mobile or edge hardware
 
 ## Author
-Gurneet Kaur | [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
+Gurneet Kaur | [LinkedIn]((https://www.linkedin.com/in/gurneetkaur430ba9249/))
